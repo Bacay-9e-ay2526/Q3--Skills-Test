@@ -1,0 +1,61 @@
+body{
+    background: linear-gradient(to right, #141e30, #243b55);
+    font-family: Arial, Helvetica, sans-serif;
+    background-image: url(pngtree-classic-cinema-auditorium-with-empty-red-seats-and-blue-walls-image_20909108.webp);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+.container-fluid{
+    background-color: white;
+    max-width: 500px;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 10px;
+    border-style: double;
+    box-shadow: 11px 10px 5px 0px rgba(0,0,0,0.75);
+}
+
+h1{
+    text-align: center;
+    color: #c0392b;
+    margin-bottom: 20px;
+}
+
+h2{
+    color: #2c3e50;
+}
+
+h3, h4, h5{
+    color: #34495e;
+}
+
+label{
+    font-weight: bold;
+    margin-top: 10px;
+    color: #2c3e50;
+}
+
+input{
+    margin-bottom: 15px;
+    border-radius: 5px;
+}
+
+button{
+    margin-top: 10px;
+    margin-right: 10px;
+    background-color: #c0392b;
+    border: none;
+}
+
+button:hover{
+    background-color: #e74c3c;
+}
+
+p{
+    margin: 5px 0;
+    color: #555;
+}
